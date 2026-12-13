@@ -9,8 +9,6 @@ spring:
     include: null
 jwt:
   secret: ${KEYSECRET_SECURITY}
-sms:
-  sender-id: ${SMS_SENDER_ID:}
 springdoc:
   swagger-ui.path: "/v3/swagger-ui.html"
   api-docs.path: "/v3/api-docs"
