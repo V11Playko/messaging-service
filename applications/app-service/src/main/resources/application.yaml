@@ -9,6 +9,10 @@ spring:
     include: null
 jwt:
   secret: ${KEYSECRET_SECURITY}
+sns:
+  region: ${SNS_AWS_REGION:us-east-1}
+  access-key: ${SNS_AWS_ACCESS_KEY_ID}
+  secret-key: ${SNS_AWS_SECRET_ACCESS_KEY}
 springdoc:
   swagger-ui.path: "/v3/swagger-ui.html"
   api-docs.path: "/v3/api-docs"
