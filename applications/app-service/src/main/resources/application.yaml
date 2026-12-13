@@ -1,12 +1,20 @@
 server:
-  port: 8080
+  port: 8093
 spring:
   application:
-    name: "MessagingService"
+    name: "messaging-service"
   devtools:
     add-properties: false
   profiles:
     include: null
+jwt:
+  secret: ${KEYSECRET_SECURITY}
+sms:
+  sender-id: ${SMS_SENDER_ID:}
+springdoc:
+  swagger-ui.path: "/v3/swagger-ui.html"
+  api-docs.path: "/v3/api-docs"
+  show-actuator: true
 management:
   endpoints:
     web:
